@@ -1,0 +1,7 @@
+{
+  "name": "EcoSort Ai final",
+  "description": "A smart waste sorting assistant using Gemini 3 Pro to identify waste items and provide recycling instructions with a beautiful nature-themed UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
